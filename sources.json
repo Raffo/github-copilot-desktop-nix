@@ -1,20 +1,20 @@
 {
-  "version": "1.5.0",
-  "tag": "v1.5.0",
+  "version": "1.6.0",
+  "tag": "v1.6.0",
   "x86_64-linux": {
     "name": "GitHub-Copilot-linux-x64.AppImage",
-    "hash": "sha256-sq+RFAsMjL5cSAfwcG3KGHVpvJ2YW5PnkeHEoFf7t+c="
+    "hash": "sha256-qplQkGCbovzN1jc1DOX1rvCqA+fq2PSrgl80fRaw99c="
   },
   "aarch64-linux": {
     "name": "GitHub-Copilot-linux-arm64.AppImage",
-    "hash": "sha256-a/BgDjse+VaKaEEs4uvUAXLQSPlGRjnQDnB8i6dFbgA="
+    "hash": "sha256-D0aG9hAG5DgJ+J+1/EAWFG8xJ0A0P43d6k65AsZxP5w="
   },
   "x86_64-darwin": {
     "name": "GitHub-Copilot-darwin-x64.tar.gz",
-    "hash": "sha256-xLmAmUouA+qQ36/qDUVIYy+mCqEiBlPuxQhfVJus6so="
+    "hash": "sha256-jtWNnGfQA1m2XHNDLoqPVpYue9kCJI5MA1+XB1bU0wM="
   },
   "aarch64-darwin": {
     "name": "GitHub-Copilot-darwin-arm64.tar.gz",
-    "hash": "sha256-QiJVU+aJ/G7RcNmuMus0qIRN6AJVTUMq1n/wN2CR0PE="
+    "hash": "sha256-yZNiV9+ZmtuY4DX/F4f/fplgdpjoOsoDy+Nm+AFE4fI="
   }
 }
